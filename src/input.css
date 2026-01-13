@@ -1,0 +1,18 @@
+@import "tailwindcss";
+
+.menu{
+    @apply hover:text-blue-600 inline-block hover:scale-110 transition-all transform origin-center
+}
+.developers{
+    @apply w-25 h-7 bg-gray-300/20
+}
+.footer-menu{
+    @apply text-gray-500 hover:text-blue-600 transition-colors text-sm 
+}
+
+@layer base{
+    li{
+        @apply py-2
+    }
+}
+

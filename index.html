@@ -1,0 +1,297 @@
+<!doctype html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="./src/output.css" rel="stylesheet">
+</head>
+
+<body class="bg-gray-100">
+  <div class="min-h-screen">
+    <header class=" sticky top-0 z-50 bg-white/95 w-full backdrop-blur-sm border-b border-gray-100">
+      <nav class="py-6 flex justify-between items-center container mx-auto ">
+        <div class="text-xl font-semibold flex text-gray-900 group cursor-pointer">
+          <span
+            class="bg-blue-600 text-white w-8 h-8 rounded-lg flex justify-center items-center mr-1  group-hover:scale-110">T</span>
+          TailwindPractice
+        </div>
+        <div class="flex gap-12">
+          <ol class="flex items-center justify-center gap-7 text-gray-600 text-sm font-medium">
+            <li><a href="#" class="menu">Features</a></li>
+            <li><a href="#" class="menu">Documentations</a></li>
+            <li><a href="#" class="menu">Examples</a></li>
+            <li><a href="#" class="menu">Blog</a></li>
+          </ol>
+          <button class="bg-blue-600 text-white rounded-full text-center px-4 py-2 ml-2">Get Started</button>
+        </div>
+      </nav>
+    </header>
+    <main>
+      <section class="relative h-screen">
+        <div class="absolute inset-0 overflow-hidden">
+          <img src="./images/bg_image.jfif" alt="" class="w-full h-full object-cover">
+          <div class="absolute inset-0 bg-linear-to-b from-gray-900/50 to-gray-900 "></div>
+        </div>
+        <div class="relative container mx-auto top-10">
+          <button class="border border-blue-500 rounded-full px-6 py-2 flex items-center gap-3">
+            <span class="absolute rounded-full inline-flex w-2 h-2 bg-blue-600 animate-ping"></span>
+            <span class="relative rounded-full inline-flex w-2 h-2 bg-blue-600"></span>
+            <span class="text-blue-500 text-sm font-bold">New Features Available</span>
+          </button>
+          <div class="mt-7">
+            <h1 class="text-white font-bold text-6xl">Master Tailwind CSS</h1>
+            <span class="text-blue-300 font-bold text-6xl">Buid Faster.</span>
+            <p class="w-1/2 text-gray-300 text-xl my-7 leading-relaxed">A utility-first CSS framework packed with
+              classes like flex, pt-4, text-center and rotate-90 that can be composedtobuild any design, directly in
+              your markup.</p>
+          </div>
+          <div class="flex items-center gap-5 mb-10">
+            <div class="bg-blue-600 inline-block text-white rounded-xl">
+              <button
+                class="flex px-6 py-3 items-center cursor-pointer hover:bg-blue-700 hover:rounded-xl font-bold shadow-lg shadow-blue-600/30 transition-all">
+                Get Started
+                <span>
+                  <svg class="w-6 h-6 text-white" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24"
+                    height="24" fill="none" viewBox="0 0 24 24">
+                    <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                      d="M19 12H5m14 0-4 4m4-4-4-4" />
+                  </svg>
+                </span>
+              </button>
+            </div>
+            <div class="">
+              <button
+                class="bg-gray-800 px-4 py-3 text-white font-bold rounded-xl border border-gray-700 cursor-pointer hover:bg-gray-700 transition-all">View
+                Documentations</button>
+            </div>
+          </div>
+          <div class="border-t border-gray-900 w-1/2 mb-5"></div>
+          <div>
+            <p class="text-gray-400">Trusted by developers at</p>
+            <div class="flex gap-3 mt-4">
+              <div class="developers"></div>
+              <div class="developers"></div>
+              <div class="developers"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <div class=" mt-10">
+        <h3 class="text-4xl text-center font-bold py-5 text-gray-900">Why use Tailwind CSS?</h3>
+        <p class="pb-5 text-gray-600 text-center leading-relaxed text-lg">Rapidly build modern websites without ever
+          leaving your
+          HTML.</p>
+
+        <div class="container mx-auto mb-10 grid grid-cols-3">
+          <div
+            class="bg-white relative block max-w-sm  rounded-xl  shadow-sm  hover:shadow-xl transition-all duration-300 group">
+            <div class="overflow-hidden rounded-t-xl">
+              <img
+                class=" w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 group-hover:overflow-hidden"
+                src="./images/computer.jfif" alt="" />
+              <div class="absolute top-8 left-10 bg-blue-50 px-3 py-1 text-xl font-semibold text-blue-700 rounded-full">
+                Workflow</div>
+            </div>
+            <div class="p-6">
+              <h3 class="text-xl font-bold text-gray-900 mb-2 group-hover:text-blue-600">Utility-First Fundamentals</h3>
+              <p class="text-gray-600 leading-relaxed">Build complex components from a primitive set of utility classes
+                without leaving your HTML.</p>
+              <div class="border-t border-gray-300 my-5"></div>
+              <span class="flex items-center gap-1 text-blue-600">
+                <p>learn more</p>
+                <svg class="w-4 h-4 group-hover:translate-x-1 transition-transform" aria-hidden="true"
+                  xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24">
+                  <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                    d="m9 5 7 7-7 7" />
+                </svg>
+              </span>
+            </div>
+          </div>
+
+          <div
+            class="bg-white relative block max-w-sm  rounded-xl  shadow-sm  hover:shadow-xl transition-all duration-300 group">
+            <div class="overflow-hidden rounded-t-xl">
+              <img
+                class=" w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 group-hover:overflow-hidden"
+                src="./images/grapg.jfif" alt="" />
+              <div class="absolute top-8 left-10 bg-blue-50 px-3 py-1 text-xl font-semibold text-blue-700 rounded-full">
+                Mobile First</div>
+            </div>
+            <div class="p-6">
+              <h3 class="text-xl font-bold text-gray-900 mb-2 group-hover:text-blue-600">Responsive Design</h3>
+              <p class="text-gray-600 leading-relaxed">Every utility class in Tailwind can be applied conditionally at
+                different breakpoints.</p>
+              <div class="border-t border-gray-300 my-5"></div>
+              <span class="flex items-center gap-1 text-blue-600">
+                <p>learn more</p>
+                <svg class="w-4 h-4 group-hover:translate-x-1 transition-transform" aria-hidden="true"
+                  xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24">
+                  <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                    d="m9 5 7 7-7 7" />
+                </svg>
+              </span>
+            </div>
+          </div>
+
+          <div
+            class="bg-white relative block max-w-sm  rounded-xl  shadow-sm  hover:shadow-xl transition-all duration-300 group">
+            <div class="overflow-hidden rounded-t-xl">
+              <img
+                class=" w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 group-hover:overflow-hidden"
+                src="./images/work.jfif" alt="" />
+              <div class="absolute top-8 left-10 bg-blue-50 px-3 py-1 text-xl font-semibold text-blue-700 rounded-full">
+                Architecture</div>
+            </div>
+            <div class="p-6">
+              <h3 class="text-xl font-bold text-gray-900 mb-2 group-hover:text-blue-600">Component Extraction</h3>
+              <p class="text-gray-600 leading-relaxed">Extracting components with @apply or React components is easy
+                when patterns emerge.</p>
+              <div class="border-t border-gray-300 my-5"></div>
+              <span class="flex items-center gap-1 text-blue-600">
+                <p>learn more</p>
+                <svg class="w-4 h-4 group-hover:translate-x-1 transition-transform" aria-hidden="true"
+                  xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24">
+                  <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                    d="m9 5 7 7-7 7" />
+                </svg>
+              </span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="bg-white py-10">
+        <h3 class="text-center text-3xl text-gray-900 font-bold mb-6">Ready to start building?</h3>
+        <p class="text-center text-lg text-gray-600 mb-8">Get started with Tailwind CSS today and experience the
+          difference in your development workflow.</p>
+        <div class="container mx-auto p-8 bg-gray-50 rounded-2xl border border-gray-100 text-left mb-10">
+          <div class="font-mono text-sm text-gray-800 overflow-x-auto">
+            <span class="text-blue-600">export default</span> <span class="text-purple-600">function</span>
+            <spam class="text-yellow-600">App</spam>() { <br>
+            <span class="text-purple-600 pl-2">return</span> ( <br>
+            <<span class="text-red-600">h1</span> <span class="text-green-600">className</span>=<span
+                class="text-blue-500">"text-3xl font-bold underline"</span>><br>
+              Hello world! <br>
+              <<span class="text-red-600">/h1</span>><br>
+                )<br>
+                }
+          </div>
+        </div>
+        <div class="border-t border-gray-400 "></div>
+      </div>
+    </main>
+
+    <footer class="bg-white">
+      <div class="container mx-auto gap-3 grid grid-cols-4">
+        <div class="space-y-5">
+          <div class="text-xl font-semibold flex text-gray-900 group cursor-pointer">
+            <span
+              class="bg-blue-600 text-white w-8 h-8 rounded-lg flex justify-center items-center mr-1  group-hover:scale-110">T</span>
+            TailwindPractice
+          </div>
+          <p class="text-gray-500 text-sm leading-relaxed">A practice project designed to demonstrate Tailwind CSS
+            utility classes and responsive design patterns.</p>
+        </div>
+
+        <div>
+          <div>
+            <h3 class="font-semibold text-gray-900 mb-4">Product</h3>
+          </div>
+          <ul>
+            <li class="">
+              <a href="#" class="footer-menu">Features</a>
+            </li>
+            <li>
+              <a href="#" class="footer-menu">Integrations</a>
+            </li>
+            <li>
+              <a href="#" class="footer-menu">Pricing</a>
+            </li>
+            <li>
+              <a href="#" class="footer-menu">FAQ</a>
+            </li>
+          </ul>
+        </div>
+
+        <div>
+          <div>
+            <h3 class="font-semibold text-gray-900 mb-4">Resources</h3>
+          </div>
+          <ul>
+            <li>
+              <a href="#" class="footer-menu">Documentation</a>
+            </li>
+            <li>
+              <a href="#" class="footer-menu">Guides</a>
+            </li>
+            <li>
+              <a href="#" class="footer-menu">API Status</a>
+            </li>
+            <li>
+              <a href="#" class="footer-menu">Community</a>
+            </li>
+          </ul>
+        </div>
+
+        <div>
+          <div>
+            <h3 class="font-semibold text-gray-900 mb-4">Company</h3>
+          </div>
+          <ul>
+            <li>
+              <a href="#" class="footer-menu">About</a>
+            </li>
+            <li>
+              <a href="#" class="footer-menu">Blog</a>
+            </li>
+            <li>
+              <a href="#" class="footer-menu">Careers</a>
+            </li>
+            <li>
+              <a href="#" class="footer-menu">Contact</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div class="container mx-auto border-t border-gray-200 my-10"></div>
+      <div class="container mx-auto flex justify-between  py-10">
+        <div>
+          <p class="text-gray-400 text-sm flex items-center">© 2024 TailwindPractice. Made with ❤ for learning</p>
+        </div>
+        <div class="flex gap-3 mr-10">
+          <a href="#">
+            <svg class="w-6 h-6 text-gray-800" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24"
+              height="24" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path fill-rule="evenodd"
+                d="M12.006 2a9.847 9.847 0 0 0-6.484 2.44 10.32 10.32 0 0 0-3.393 6.17 10.48 10.48 0 0 0 1.317 6.955 10.045 10.045 0 0 0 5.4 4.418c.504.095.683-.223.683-.494 0-.245-.01-1.052-.014-1.908-2.78.62-3.366-1.21-3.366-1.21a2.711 2.711 0 0 0-1.11-1.5c-.907-.637.07-.621.07-.621.317.044.62.163.885.346.266.183.487.426.647.71.135.253.318.476.538.655a2.079 2.079 0 0 0 2.37.196c.045-.52.27-1.006.635-1.37-2.219-.259-4.554-1.138-4.554-5.07a4.022 4.022 0 0 1 1.031-2.75 3.77 3.77 0 0 1 .096-2.713s.839-.275 2.749 1.05a9.26 9.26 0 0 1 5.004 0c1.906-1.325 2.74-1.05 2.74-1.05.37.858.406 1.828.101 2.713a4.017 4.017 0 0 1 1.029 2.75c0 3.939-2.339 4.805-4.564 5.058a2.471 2.471 0 0 1 .679 1.897c0 1.372-.012 2.477-.012 2.814 0 .272.18.592.687.492a10.05 10.05 0 0 0 5.388-4.421 10.473 10.473 0 0 0 1.313-6.948 10.32 10.32 0 0 0-3.39-6.165A9.847 9.847 0 0 0 12.007 2Z"
+                clip-rule="evenodd" />
+            </svg>
+
+          </a>
+          <a href="">
+            <svg class="w-6 h-6 text-gray-800 " aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24"
+              height="24" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path fill-rule="evenodd"
+                d="M22 5.892a8.178 8.178 0 0 1-2.355.635 4.074 4.074 0 0 0 1.8-2.235 8.343 8.343 0 0 1-2.605.981A4.13 4.13 0 0 0 15.85 4a4.068 4.068 0 0 0-4.1 4.038c0 .31.035.618.105.919A11.705 11.705 0 0 1 3.4 4.734a4.006 4.006 0 0 0 1.268 5.392 4.165 4.165 0 0 1-1.859-.5v.05A4.057 4.057 0 0 0 6.1 13.635a4.192 4.192 0 0 1-1.856.07 4.108 4.108 0 0 0 3.831 2.807A8.36 8.36 0 0 1 2 18.184 11.732 11.732 0 0 0 8.291 20 11.502 11.502 0 0 0 19.964 8.5c0-.177 0-.349-.012-.523A8.143 8.143 0 0 0 22 5.892Z"
+                clip-rule="evenodd" />
+            </svg>
+
+          </a>
+          <a href="#">
+            <svg class="w-6 h-6 text-gray-800 dark:text-white" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"
+              width="24" height="24" fill="none" stroke="currentColor"  viewBox="0 0 24 24">
+              <path fill-rule="evenodd"
+                d="M12.51 8.796v1.697a3.738 3.738 0 0 1 3.288-1.684c3.455 0 4.202 2.16 4.202 4.97V19.5h-3.2v-5.072c0-1.21-.244-2.766-2.128-2.766-1.827 0-2.139 1.317-2.139 2.676V19.5h-3.19V8.796h3.168ZM7.2 6.106a1.61 1.61 0 0 1-.988 1.483 1.595 1.595 0 0 1-1.743-.348A1.607 1.607 0 0 1 5.6 4.5a1.601 1.601 0 0 1 1.6 1.606Z"
+                clip-rule="evenodd" />
+              <path d="M7.2 8.809H4V19.5h3.2V8.809Z" />
+            </svg>
+
+          </a>
+        </div>
+      </div>
+    </footer>
+  </div>
+</body>
+
+</html>
